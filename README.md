@@ -360,7 +360,7 @@ I enjoy building complete software systems—from networking and operating syste
 
 📊 Data Analysis • 🔬 Research  • 🤖 Machine Learning • 🔐 Cybersecurity • 🌐 IoT
 
-`Artificial Intelligence`  · `Machine Learning`
+`Artificial Intelligence`  · `Machine Learning`· `Deep Learning`
 
 ---
 ## 📬 Connect With Me
