@@ -1,422 +1,1064 @@
 <p align="center">
-<a href="https://github.com/shahidazam2020-oss/priority-preemptive-scheduling2/stargazers">
-    <img src="https://img.shields.io/github/stars/shahidazam2020-oss/priority-preemptive-scheduling2?style=social&cacheSeconds=60" alt="GitHub Stars">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:0072FF&height=250&section=header&text=PREEMPTIVE%20PRIORITY%20SCHEDULING&fontSize=32&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=PYTHON%20%7C%20OPERATING%20SYSTEMS%20%7C%20CPU%20SCHEDULING&descAlignY=60&descSize=14" width="100%">
+</p>
+
+<h1 align="center">⚙️ Preemptive Priority CPU Scheduling</h1>
+
+<h3 align="center">A Python-Based Operating System Scheduling Simulator</h3>
+
+<p align="center">
+  <b>Process Management • Priority Scheduling • CPU Preemption • Performance Analysis</b>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Language-Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/Domain-Operating%20Systems-0078D4?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Algorithm-Preemptive%20Priority-8A2BE2?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Interface-Command%20Line-009688?style=for-the-badge">
+</p>
+
+<p align="center">
+  <a href="https://github.com/shahidazam2020-oss/priority-preemptive-scheduling2/stargazers">
+    <img src="https://img.shields.io/github/stars/shahidazam2020-oss/priority-preemptive-scheduling2?style=social">
   </a>
-<a href="https://github.com/shahidazam2020-oss/priority-preemptive-scheduling2/forks">
-    <img src="https://img.shields.io/github/forks/shahidazam2020-oss/priority-preemptive-scheduling2?style=social&cacheSeconds=60" alt="GitHub Forks">
+  <a href="https://github.com/shahidazam2020-oss/priority-preemptive-scheduling2/network/members">
+    <img src="https://img.shields.io/github/forks/shahidazam2020-oss/priority-preemptive-scheduling2?style=social">
   </a>
-  <a href="https://github.com/shahidazam2020-oss/priority-preemptive-scheduling2/commits">
-    <img src="https://img.shields.io/github/last-commit/shahidazam2020-oss/priority-preemptive-scheduling2?display_timestamp=committer&style=flat-square" alt="Last Commit">
+  <img src="https://img.shields.io/github/last-commit/shahidazam2020-oss/priority-preemptive-scheduling2?style=flat-square&color=blue">
+  <img src="https://img.shields.io/github/repo-size/shahidazam2020-oss/priority-preemptive-scheduling2?style=flat-square&color=success">
+  <img src="https://img.shields.io/github/languages/top/shahidazam2020-oss/priority-preemptive-scheduling2?style=flat-square&color=yellow">
+</p>
+
+<p align="center">
+  <a href="https://github.com/shahidazam2020-oss/priority-preemptive-scheduling2">
+    <img src="https://img.shields.io/badge/GitHub-View%20Repository-181717?style=for-the-badge&logo=github">
+  </a>
+  <a href="https://github.com/shahidazam2020-oss/priority-preemptive-scheduling2/archive/refs/heads/main.zip">
+    <img src="https://img.shields.io/badge/Download-Source%20Code-2EA44F?style=for-the-badge&logo=github">
   </a>
 </p>
 
+<p align="center">
+  <a href="#-overview">Overview</a> •
+  <a href="#-features">Features</a> •
+  <a href="#-algorithm">Algorithm</a> •
+  <a href="#-performance-metrics">Metrics</a> •
+  <a href="#-sample-output">Output</a> •
+  <a href="#-installation">Installation</a>
+</p>
+
 ---
-# ⚙️ Preemptive Priority CPU Scheduling
 
-A Python implementation of the **Preemptive Priority Scheduling Algorithm**, an important CPU scheduling technique used in Operating Systems. This project simulates process execution, priority based preemption, and calculates essential CPU scheduling performance metrics.
+# 📑 Table of Contents
 
-## 📌 Project Overview
+- [🌟 Overview](#-overview)
+- [🎯 Project Objectives](#-project-objectives)
+- [✨ Features](#-features)
+- [🧠 Understanding Priority Scheduling](#-understanding-priority-scheduling)
+- [⚙️ Algorithm](#️-algorithm)
+- [🔄 Scheduling Workflow](#-scheduling-workflow)
+- [📊 Performance Metrics](#-performance-metrics)
+- [🧪 Sample Input](#-sample-input)
+- [📈 Sample Results](#-sample-results)
+- [🖥️ Sample Output](#️-sample-output)
+- [⚠️ Starvation](#️-starvation)
+- [🏗️ Algorithm Architecture](#️-algorithm-architecture)
+- [🛠️ Technology Stack](#️-technology-stack)
+- [📁 Repository Structure](#-repository-structure)
+- [⚙️ Installation](#️-installation)
+- [🚀 How to Run](#-how-to-run)
+- [🔍 Code Explanation](#-code-explanation)
+- [🧪 Testing and Validation](#-testing-and-validation)
+- [📌 Key Observations](#-key-observations)
+- [⚠️ Limitations](#️-limitations)
+- [🚀 Future Improvements](#-future-improvements)
+- [📚 Learning Outcomes](#-learning-outcomes)
+- [🤝 Contributions](#-contributions)
+- [📜 License](#-license)
+- [👨‍💻 About the Developer](#-about-the-developer)
+- [🔗 Connect With Me](#-connect-with-me)
 
-**Preemptive Priority Scheduling** is a CPU scheduling algorithm in which each process is assigned a priority. The CPU always executes the highest priority process among the processes currently in the ready queue.
+---
+
+# 🌟 Overview
+
+The **Preemptive Priority CPU Scheduling** project is a Python-based implementation of a CPU scheduling algorithm used in Operating Systems.
+
+The algorithm assigns a priority value to each process and selects the highest-priority available process for CPU execution.
+
+Unlike non-preemptive scheduling, a currently running process can be interrupted when a newly arrived process has a higher priority.
+
+This implementation simulates process execution and calculates important scheduling performance metrics, including:
+
+- Completion Time (CT)
+- Turnaround Time (TAT)
+- Waiting Time (WT)
+- Average Waiting Time
+- Average Turnaround Time
+
+The program accepts process information through the terminal and displays the calculated scheduling results.
+
+## 📌 Project Information
+
+| Attribute | Description |
+|---|---|
+| Project Name | Preemptive Priority CPU Scheduling |
+| Developer | Shahid Azam |
+| Programming Language | Python |
+| Project Domain | Operating Systems |
+| Algorithm | Preemptive Priority Scheduling |
+| Execution Environment | Command Line |
+| Input Method | Interactive Terminal Input |
+| Output Method | Terminal Results |
+| Main File | `python3 priority_preemptive.py` |
+| Repository | GitHub |
+
+## 🎯 Project Vision
+
+To demonstrate the working principles of preemptive priority scheduling through a practical Python implementation and understand how operating systems allocate CPU time among competing processes.
+
+---
+
+# 🎯 Project Objectives
+
+- Understand CPU scheduling fundamentals.
+- Implement preemptive priority scheduling in Python.
+- Simulate process arrival and execution.
+- Implement priority-based process selection.
+- Demonstrate CPU preemption.
+- Calculate Completion Time.
+- Calculate Turnaround Time.
+- Calculate Waiting Time.
+- Calculate average scheduling metrics.
+- Understand process starvation.
+- Explore operating system process management.
+
+---
+
+# ✨ Features
+
+| Feature | Description |
+|---|---|
+| ⚙️ Preemptive Scheduling | Interrupts a running process when a higher-priority process arrives |
+| 🎯 Priority Selection | Selects the available process with the highest priority |
+| ⏱️ Arrival Time | Supports different process arrival times |
+| 🔄 Burst Time | Supports different CPU burst times |
+| 📋 Process Management | Accepts multiple processes |
+| 🧮 Completion Time | Calculates process completion time |
+| 📊 Turnaround Time | Calculates process turnaround time |
+| ⌛ Waiting Time | Calculates process waiting time |
+| 📈 Average Waiting Time | Calculates average waiting time |
+| 📉 Average Turnaround Time | Calculates average turnaround time |
+| 💻 Interactive Input | Accepts process information through the terminal |
+| 🖥️ Result Display | Displays scheduling results in tabular form |
+| ⚠️ Starvation Demonstration | Explains the starvation problem associated with priority scheduling |
+
+---
+
+# 🧠 Understanding Priority Scheduling
+
+Priority Scheduling is a CPU scheduling technique in which each process is assigned a priority.
+
+The CPU selects the process with the highest priority from the ready queue.
 
 In this implementation:
 
 > **Lower priority number = Higher priority**
 
-When a new process arrives with a higher priority than the currently running process, the CPU **preempts** the current process and starts executing the newly arrived process.
-
-This project is developed for **educational and academic purposes** to demonstrate how CPU scheduling works internally.
-
----
-
-## ✨ Features
-
-• Preemptive priority based CPU scheduling
-• Dynamic ready queue management
-• Automatic process preemption
-• Support for different arrival times
-• Support for different burst times
-• Support for different priority levels
-• Completion Time calculation
-• Turnaround Time calculation
-• Waiting Time calculation
-• Response Time calculation
-• Average Waiting Time calculation
-• Average Turnaround Time calculation
-• Demonstration of starvation in priority scheduling
-• Interactive process input through the terminal
-
----
-
-## 🧠 Algorithm
-
-**The algorithm follows these main steps:**
-
-1. Read the number of processes.
-2. Enter the Arrival Time, Burst Time, and Priority of each process.
-3. Start execution from the earliest arriving process.
-4. Check the ready queue for available processes.
-5. Select the process with the highest priority.
-6. If a higher priority process arrives, preempt the currently running process.
-7. Continue execution until all processes are completed.
-8. Calculate the scheduling performance metrics.
-9. Display the final scheduling results.
-
 ## Priority Rule
 
-| Priority Value | Meaning          |
-| -------------- | ---------------- |
-| `1`            | Highest Priority |
-| `2`            | High Priority    |
-| `3`            | Medium Priority  |
-| `4`            | Low Priority     |
-| `5`            | Lowest Priority  |
+| Priority Value | Meaning |
+|---|---|
+| `1` | Highest Priority |
+| `2` | High Priority |
+| `3` | Medium Priority |
+| `4` | Low Priority |
+| `5` | Lowest Priority |
+
+### Example
+
+Consider two processes:
+
+| Process | Priority |
+|---|---:|
+| P1 | 3 |
+| P2 | 1 |
+
+Process P2 has a higher priority because its priority number is smaller.
+
+Therefore, P2 is selected when both processes are available.
+
+## Preemptive vs. Non-Preemptive Scheduling
+
+| Aspect | Preemptive Priority | Non-Preemptive Priority |
+|---|---|---|
+| CPU Interruption | Possible | Not possible during execution |
+| Process Selection | Based on available priority | Based on available priority |
+| Execution | Can be interrupted | Continues until completion |
+| Responsiveness | Higher for newly arrived high-priority processes | Depends on current process completion |
+| Implementation | More complex | Relatively simpler |
+
+This repository implements **Preemptive Priority Scheduling**.
 
 ---
 
-## 📊 Scheduling Metrics
+# ⚙️ Algorithm
 
-**The program calculates the following metrics:**
+The program follows a time-based scheduling approach.
 
-### Completion Time (CT)
+## Main Algorithm Steps
 
-**The time at which a process finishes execution.**
+1. Read the number of processes.
+2. Assign a process ID to each process.
+3. Accept Arrival Time.
+4. Accept Burst Time.
+5. Accept Priority.
+6. Initialize the remaining burst time.
+7. Start CPU scheduling.
+8. Check which processes have arrived.
+9. Select the available process with the smallest priority number.
+10. Execute the selected process for one time unit.
+11. Check whether a higher-priority process has arrived.
+12. Preempt the current process when required.
+13. Continue until all processes are completed.
+14. Calculate Completion Time.
+15. Calculate Turnaround Time.
+16. Calculate Waiting Time.
+17. Display the final results and average metrics.
 
-### Turnaround Time (TAT)
+## Algorithm Pseudocode
 
 ```text
-TAT = CT − AT
+START
+
+INPUT number_of_processes
+
+FOR each process:
+    INPUT arrival_time
+    INPUT burst_time
+    INPUT priority
+
+    remaining_time = burst_time
+
+SET current_time = 0
+SET completed = 0
+
+WHILE completed < number_of_processes:
+
+    current_process = NONE
+    highest_priority = INFINITY
+
+    FOR each process:
+
+        IF arrival_time <= current_time
+           AND remaining_time > 0:
+
+            IF priority < highest_priority:
+
+                highest_priority = priority
+                current_process = process
+
+    IF current_process is NONE:
+
+        current_time = current_time + 1
+
+    ELSE:
+
+        remaining_time = remaining_time - 1
+        current_time = current_time + 1
+
+        IF remaining_time == 0:
+
+            completion_time = current_time
+            turnaround_time = completion_time - arrival_time
+            waiting_time = turnaround_time - burst_time
+
+            completed = completed + 1
+
+DISPLAY process results
+
+CALCULATE average waiting time
+CALCULATE average turnaround time
+
+END
+```
+
+---
+
+# 🔄 Scheduling Workflow
+
+The following diagram illustrates the scheduling process.
+
+```mermaid
+flowchart TD
+    A["Start"]
+    B["Enter Number of Processes"]
+    C["Enter Arrival Time"]
+    D["Enter Burst Time"]
+    E["Enter Priority"]
+    F["Initialize Remaining Burst Time"]
+    G["Check Available Processes"]
+    H{"Process Available?"}
+    I["Select Highest Priority Process"]
+    J["Execute for One Time Unit"]
+    K{"Process Completed?"}
+    L["Calculate CT, TAT and WT"]
+    M{"All Processes Completed?"}
+    N["Calculate Average Metrics"]
+    O["Display Scheduling Results"]
+    P["End"]
+    Q["Increment CPU Time"]
+
+    A --> B --> C --> D --> E --> F --> G
+    G --> H
+    H -- No --> Q
+    Q --> G
+    H -- Yes --> I --> J --> K
+    K -- Yes --> L --> M
+    K -- No --> G
+    M -- No --> G
+    M -- Yes --> N --> O --> P
+```
+
+## Process Execution Logic
+
+```mermaid
+flowchart TD
+    A["New Process Arrives"]
+    B["Check Current Ready Processes"]
+    C["Compare Priority Values"]
+    D{"New Process Has Higher Priority?"}
+    E["Preempt Current Process"]
+    F["Continue Current Process"]
+    G["Execute Selected Process"]
+    H["Update Remaining Burst Time"]
+
+    A --> B --> C --> D
+    D -- Yes --> E --> G
+    D -- No --> F --> G
+    G --> H
+```
+
+---
+
+# 📊 Performance Metrics
+
+The program calculates three main process scheduling metrics and two average performance values.
+
+## 1. Completion Time (CT)
+
+Completion Time represents the time at which a process finishes execution.
+
+```text
+CT = Time at which the process completes
+```
+
+## 2. Turnaround Time (TAT)
+
+Turnaround Time represents the total time between process arrival and completion.
+
+**Formula:**
+
+```text
+TAT = CT - AT
 ```
 
 Where:
 
-`CT` = Completion Time
-`AT` = Arrival Time
+- CT = Completion Time
+- AT = Arrival Time
 
-### Waiting Time (WT)
+## 3. Waiting Time (WT)
+
+Waiting Time represents the total time a process spends waiting for CPU execution.
+
+**Formula:**
 
 ```text
-WT = TAT − BT
+WT = TAT - BT
 ```
 
 Where:
 
-`TAT` = Turnaround Time
-`BT` = Burst Time
+- TAT = Turnaround Time
+- BT = Burst Time
 
-### Response Time (RT)
+## 4. Average Waiting Time
+
+The average waiting time represents the mean waiting time of all processes.
+
+**Formula:**
 
 ```text
-RT = First CPU Start Time − Arrival Time
+Average WT = Sum of Waiting Times / Number of Processes
 ```
 
-**Response Time represents how long a process waits before receiving CPU time for the first time.**
+## 5. Average Turnaround Time
+
+The average turnaround time represents the mean turnaround time of all processes.
+
+**Formula:**
+
+```text
+Average TAT = Sum of Turnaround Times / Number of Processes
+```
+
+## Metrics Summary
+
+| Metric | Formula |
+|---|---|
+| Completion Time | Time at process completion |
+| Turnaround Time | CT - AT |
+| Waiting Time | TAT - BT |
+| Average Waiting Time | ΣWT / N |
+| Average Turnaround Time | ΣTAT / N |
 
 ---
 
-## 🧪 Sample Input
+# 🧪 Sample Input
 
-The following processes are used to demonstrate the algorithm:
+The following sample dataset is used in the project's existing README.
 
-| PID | Arrival Time | Burst Time | Priority |
-| :-: | -----------: | ---------: | -------: |
-|  P1 |            0 |         10 |        3 |
-|  P2 |            2 |          5 |        1 |
-|  P3 |            4 |          3 |        4 |
-|  P4 |            6 |          8 |        2 |
-|  P5 |            8 |          1 |        5 |
+| PID | Arrival Time (AT) | Burst Time (BT) | Priority |
+|---|---:|---:|---:|
+| P1 | 0 | 10 | 3 |
+| P2 | 2 | 5 | 1 |
+| P3 | 4 | 3 | 4 |
+| P4 | 6 | 8 | 2 |
+| P5 | 8 | 1 | 5 |
+
+## Sample Input Format
+
+```text
+Enter number of processes: 5
+
+Process 1
+Arrival Time: 0
+Burst Time: 10
+Priority: 3
+
+Process 2
+Arrival Time: 2
+Burst Time: 5
+Priority: 1
+
+Process 3
+Arrival Time: 4
+Burst Time: 3
+Priority: 4
+
+Process 4
+Arrival Time: 6
+Burst Time: 8
+Priority: 2
+
+Process 5
+Arrival Time: 8
+Burst Time: 1
+Priority: 5
+```
 
 ---
 
-## 📈 Sample Results
+# 📈 Sample Results
+
+The following results correspond to the sample dataset.
 
 | PID | AT | BT | Priority | CT | TAT | WT |
-| :-: | -: | -: | -------: | -: | --: | -: |
-|  P1 |  0 | 10 |        3 | 23 |  23 | 13 |
-|  P2 |  2 |  5 |        1 |  7 |   5 |  0 |
-|  P3 |  4 |  3 |        4 | 26 |  22 | 19 |
-|  P4 |  6 |  8 |        2 | 15 |   9 |  1 |
-|  P5 |  8 |  1 |        5 | 27 |  19 | 18 |
+|---|---:|---:|---:|---:|---:|---:|
+| P1 | 0 | 10 | 3 | 23 | 23 | 13 |
+| P2 | 2 | 5 | 1 | 7 | 5 | 0 |
+| P3 | 4 | 3 | 4 | 26 | 22 | 19 |
+| P4 | 6 | 8 | 2 | 15 | 9 | 1 |
+| P5 | 8 | 1 | 5 | 27 | 19 | 18 |
 
-### 📊 Average Performance
+## Average Performance
 
-**The program also calculates average scheduling performance, including:**
+| Performance Metric | Result |
+|---|---:|
+| Average Waiting Time | 10.20 |
+| Average Turnaround Time | 15.60 |
 
-**Average Waiting Time**
-
-```text
-Average WT = ΣWT / Number of Processes
-```
-
-**Average Turnaround Time**
-
-```text
-Average TAT = ΣTAT / Number of Processes
-```
+*These values are calculated from the sample dataset above.*
 
 ---
 
-## 🔄 Example Scheduling Behavior
+# 🖥️ Sample Output
 
-**Consider the following situation:**
+The repository includes an actual program output screenshot.
 
-```text
-Time 0 → P1 starts
-Time 2 → P2 arrives with higher priority
-        ↓
-      P1 is preempted
-        ↓
-      P2 executes
-        ↓
-Time 7 → P2 completes
-        ↓
-      CPU selects the next highest priority process
-```
+<p align="center">
+  <img src="Program-Output.PNG" alt="Preemptive Priority CPU Scheduling Program Output" width="90%">
+</p>
 
-This demonstrates the main concept behind **preemptive priority scheduling**.
+<p align="center">
+  <b>Figure: Terminal output of the Preemptive Priority Scheduling implementation.</b>
+</p>
 
 ---
 
-## ⚠️ Starvation
+# ⚠️ Starvation
 
-One important limitation of priority scheduling is **starvation**.
+One important limitation of Priority Scheduling is **Starvation**.
 
-**A low priority process may remain in the ready queue for a very long time if higher priority processes continuously arrive.**
+Starvation occurs when a low-priority process waits for an excessively long time because higher-priority processes continue to arrive.
 
-For example:
+## Example
 
 ```text
 High Priority Process
-        ↓
-CPU
-        ↓
+        |
+        v
+      CPU
+        |
+        v
 High Priority Process
-        ↓
-CPU
-        ↓
+        |
+        v
+      CPU
+        |
+        v
 High Priority Process
-        ↓
-CPU
-        ↓
+        |
+        v
+      CPU
+        |
+        v
 Low Priority Process
-        ↓
-Waiting...
+        |
+        v
+     Waiting...
 ```
 
-### Possible Solution
+## Why Does Starvation Occur?
 
-A common solution is **aging**, where the priority of a waiting process is gradually increased over time.
+- Higher-priority processes are selected first.
+- Lower-priority processes may remain in the ready queue.
+- Continuous arrival of higher-priority processes can delay lower-priority execution.
+
+## Possible Solution: Aging
+
+Aging is a technique that gradually increases the priority of waiting processes.
+
+This can help prevent indefinite waiting.
+
+**Note:** Aging is discussed as a possible solution; it is not currently implemented in this repository.
 
 ---
 
-## 📁 Project Structure
+# 🏗️ Algorithm Architecture
+
+The implementation uses Python lists to maintain process information and scheduling state.
+
+## Data Structures
+
+| Variable | Purpose |
+|---|---|
+| `pid` | Stores process IDs |
+| `arrival` | Stores arrival times |
+| `burst` | Stores original burst times |
+| `priority` | Stores process priorities |
+| `remaining` | Stores remaining burst times |
+| `completion` | Stores completion times |
+| `waiting` | Stores waiting times |
+| `turnaround` | Stores turnaround times |
+
+## Scheduling Architecture
+
+```mermaid
+flowchart TD
+    A["Python Program"]
+    B["Process Input"]
+    C["Process Data Lists"]
+    D["Ready Process Selection"]
+    E["Priority Comparison"]
+    F["CPU Execution"]
+    G["Remaining Time Update"]
+    H["Completion Detection"]
+    I["Metric Calculation"]
+    J["Terminal Results"]
+
+    A --> B --> C --> D --> E --> F --> G --> H --> I --> J
+```
+
+---
+
+# 🛠️ Technology Stack
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/Operating%20Systems-0078D4?style=for-the-badge">
+  <img src="https://img.shields.io/badge/CPU%20Scheduling-8A2BE2?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Command%20Line-000000?style=for-the-badge&logo=windowsterminal&logoColor=white">
+</p>
+
+| Technology | Purpose |
+|---|---|
+| Python | Algorithm implementation |
+| Python Lists | Process information storage |
+| Command Line | Interactive input and output |
+| Operating Systems | CPU scheduling concepts |
+| Mathematical Calculations | Scheduling performance metrics |
+
+## Technical Concepts
+
+- Process Scheduling.
+- Priority-Based Scheduling.
+- CPU Preemption.
+- Ready Queue Management.
+- Process Execution.
+- Time-Based Simulation.
+- Scheduling Performance Analysis.
+
+---
+
+# 📁 Repository Structure
+
+The current GitHub repository contains the following files:
 
 ```text
 priority-preemptive-scheduling2/
 │
-├── priority_preemptive.py
-├── README.md
-└── sample/
-    └── sample_input.txt
+├── Program-Output.PNG
+│
+├── python3 priority_preemptive.py
+│
+└── README.md
 ```
 
----
+## File Description
 
-## 🛠️ Technologies Used
-
-| Technology                   | Purpose                  |
-| ---------------------------- | ------------------------ |
-| 🐍 Python                    | Algorithm implementation |
-| 💻 Terminal                  | User input and output    |
-| 🧠 Operating Systems         | CPU scheduling concepts  |
-| 📊 Mathematical calculations | Performance metrics      |
+| File | Description |
+|---|---|
+| `python3 priority_preemptive.py` | Main Python implementation |
+| `Program-Output.PNG` | Program execution screenshot |
+| `README.md` | Project documentation |
 
 ---
 
-## 🚀 How to Run
+# ⚙️ Installation
 
-### 1. Clone the Repository
+## Requirements
+
+Before running the project, ensure you have:
+
+- Python 3 installed.
+- A code editor such as VS Code (optional).
+- Command Prompt or Terminal.
+- Git installed (optional).
+
+## Step 1 — Install Python
+
+Download Python from:
+
+https://www.python.org/downloads/
+
+Verify installation:
+
+```bash
+python --version
+```
+
+Or:
+
+```bash
+python3 --version
+```
+
+## Step 2 — Clone Repository
 
 ```bash
 git clone https://github.com/shahidazam2020-oss/priority-preemptive-scheduling2.git
 ```
 
-### 2. Navigate to the Project
+## Step 3 — Navigate to Project
 
 ```bash
 cd priority-preemptive-scheduling2
 ```
 
-### 3. Run the Python Program
+---
+
+# 🚀 How to Run
+
+The main Python file currently contains spaces in its filename.
+
+## Windows
+
+```bash
+python "python3 priority_preemptive.py"
+```
+
+## Linux / macOS
+
+```bash
+python3 "python3 priority_preemptive.py"
+```
+
+## Alternative: Rename the Python File
+
+For easier execution, you can rename:
+
+```text
+python3 priority_preemptive.py
+```
+
+To:
+
+```text
+priority_preemptive.py
+```
+
+Then run:
 
 ```bash
 python priority_preemptive.py
 ```
 
-### 4. Enter Process Information
+## Enter Process Information
 
-The program will ask you to enter:
+The program requests:
 
-```text
-Number of processes
-Process ID
-Arrival Time
-Burst Time
-Priority
+1. Number of processes.
+2. Arrival Time.
+3. Burst Time.
+4. Priority.
+
+After receiving the information, the program executes the scheduling simulation and displays the calculated results.
+
+---
+
+# 🔍 Code Explanation
+
+The implementation uses a time-based simulation.
+
+## 1. Process Input
+
+The program accepts the number of processes and their information.
+
+```python
+n = int(input("Enter number of processes: "))
 ```
 
-**The program will then simulate the scheduling process and display the calculated results.**
+## 2. Process Information Storage
 
----
+Python lists store process information.
 
-## 💡 Key Observations
+```python
+pid = []
+arrival = []
+burst = []
+priority = []
+remaining = []
+```
 
-### Higher Priority Processes
+## 3. Process Selection
 
-**Processes with higher priority can immediately preempt processes with lower priority.**
+The program checks which processes have arrived and still have remaining execution time.
 
-### Waiting Time
+```python
+if arrival[i] <= time and remaining[i] > 0:
+```
 
-**Low priority processes generally experience longer waiting times.**
+It then selects the process with the smallest priority value.
 
-### Starvation
+```python
+if priority[i] < highest_priority:
+    highest_priority = priority[i]
+    current = i
+```
 
-**Continuous arrival of high priority processes can cause low priority processes to wait indefinitely.**
+## 4. CPU Execution
 
-### Efficient CPU Scheduling
+The selected process executes for one time unit.
 
-**Preemption allows the CPU to respond quickly when an important process arrives.**
+```python
+remaining[current] -= 1
+time += 1
+```
 
----
+This allows the algorithm to reconsider process priorities at each time unit.
 
-## 🎯 Learning Objectives
+## 5. Completion Time
 
-**This project helps students understand:**
+When a process finishes:
 
-• CPU scheduling fundamentals
-• Process management
-• Ready queue management
-• Process preemption
-• Priority based scheduling
-• Scheduling performance metrics
-• Starvation and its causes
-• Operating System scheduling strategies
+```python
+completion[current] = time
+```
 
----
+## 6. Turnaround Time
 
-## 🔮 Future Improvements
+```python
+turnaround[current] = completion[current] - arrival[current]
+```
 
-**Possible improvements for this project include:**
+## 7. Waiting Time
 
-• Add a Gantt Chart visualization
-• Add non preemptive priority scheduling
-• Add Round Robin scheduling
-• Add Shortest Job First scheduling
-• Add First Come First Serve scheduling
-• Add aging to reduce starvation
-• Add graphical user interface
-• Export scheduling results to CSV
-• Compare multiple scheduling algorithms
-• Add automated test cases
+```python
+waiting[current] = turnaround[current] - burst[current]
+```
 
----
+## 8. Average Metrics
 
-## 📚 Related Concepts
+The program calculates the average waiting and turnaround times.
 
-This project is useful for studying:
+```python
+Average_WT = total_wt / n
 
-```text
-Operating Systems
-       │
-       └── CPU Scheduling
-              │
-              ├── FCFS
-              ├── SJF
-              ├── SRTF
-              ├── Round Robin
-              ├── Priority Scheduling
-              │      └── Preemptive Priority
-              └── Multilevel Queue
+Average_TAT = total_tat / n
 ```
 
 ---
-## 👨‍💻 About the Developer
 
-**Shahid Azam**
+# 🧪 Testing and Validation
 
-**MS Computer Science Student**
-**Specialization in Artificial Intelligence**
+Testing is important to verify the correctness of CPU scheduling calculations.
 
-Institute of Management Sciences, Peshawar, Pakistan
-I enjoy building complete software systems—from networking and operating system concepts to backend architecture, machine learning, and distributed systems.
+## Recommended Test Cases
 
-- 🎓 **Degree / Field:** MS in Computer Science (Specialization in Artificial Intelligence)
-- 🏆 **Achievements:** Designed and executed 30+ machine learning and data visualization projects delivering actionable insights
-- 🎯 **Focus Areas:** Data Visualization, AI/ML, Big Data Mining
-- 📬 **Contact:** shahidazam2020@gmail.com
-- <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" width="18" height="18" valign="middle" /> WhatsApp: <a href="https://wa.me/+923412772594" target="_blank">Chat on WhatsApp</a>
+| Test Case | Scenario | Expected Behavior |
+|---|---|---|
+| TC01 | Single process | Process completes successfully |
+| TC02 | Multiple processes | All processes are scheduled |
+| TC03 | Different priorities | Highest-priority available process executes |
+| TC04 | Different arrival times | Processes execute only after arrival |
+| TC05 | Higher-priority process arrives | Current lower-priority process is preempted |
+| TC06 | Equal priorities | First encountered eligible process is selected |
+| TC07 | CPU idle time | Simulation advances until a process arrives |
+| TC08 | Zero burst time | Requires input validation |
 
-### 🔬 Research Interests
-
-📊 Data Analysis • 🔬 Research  • 🤖 Machine Learning • 🔐 Cybersecurity • 🌐 IoT
-
-`Artificial Intelligence`  · `Machine Learning`· `Deep Learning`  · `Healthcare AI`  · `Predictive Modeling` · `Explainable AI` · `Natural Language Processing` · `Large Language Models`
+*These are suggested tests, not a claim that automated tests are included in the repository.*
 
 ---
-## 📬 Connect With Me
 
- <p align="center">
-  <a href="https://mailto.shahidazam2020@gmail.com">
-    <img src="https://img.shields.io/badge/Email-shahidazam2020%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+# 📌 Key Observations
+
+## 1. Higher Priority Processes
+
+Processes with smaller priority numbers are selected before lower-priority processes when both are available.
+
+## 2. Process Preemption
+
+A newly arrived higher-priority process can interrupt the currently running process.
+
+## 3. Waiting Time
+
+Lower-priority processes may experience longer waiting times.
+
+## 4. Starvation
+
+Continuous arrival of high-priority processes can cause starvation.
+
+## 5. CPU Utilization
+
+The simulation advances CPU time one unit at a time and waits when no process is available.
+
+---
+
+# ⚠️ Limitations
+
+| Area | Current Limitation |
+|---|---|
+| User Interface | Terminal-based interaction |
+| Visualization | No generated Gantt chart |
+| Response Time | Not currently calculated |
+| Aging | Not implemented |
+| Input Validation | Additional validation is needed |
+| Zero Burst Time | Requires proper input handling |
+| Algorithm Comparison | Only preemptive priority scheduling is implemented |
+| Data Export | CSV export is not implemented |
+
+---
+
+# 🚀 Future Improvements
+
+The following features could extend the project.
+
+## Proposed Development Roadmap
+
+- [ ] 📊 Add Gantt Chart visualization.
+- [ ] 📈 Add graphical scheduling analysis.
+- [ ] ⏱️ Implement Response Time calculation.
+- [ ] ⚖️ Add Aging to reduce starvation.
+- [ ] 🔄 Implement Non-Preemptive Priority Scheduling.
+- [ ] 🔁 Add Round Robin Scheduling.
+- [ ] 📚 Add Shortest Job First Scheduling.
+- [ ] 🚀 Add First Come First Serve Scheduling.
+- [ ] 🖥️ Develop a graphical user interface.
+- [ ] 📄 Export scheduling results to CSV.
+- [ ] 📊 Compare multiple CPU scheduling algorithms.
+- [ ] 🧪 Add automated test cases.
+- [ ] 🔐 Improve input validation.
+- [ ] 📉 Generate performance comparison charts.
+
+## Future Development Roadmap
+
+```mermaid
+flowchart TD
+    A["Current Python Implementation"]
+    B["Improve Input Validation"]
+    C["Add Gantt Chart"]
+    D["Implement Response Time"]
+    E["Add Aging"]
+    F["Add More Scheduling Algorithms"]
+    G["Develop Graphical Interface"]
+    H["Advanced CPU Scheduling Simulator"]
+
+    A --> B --> C --> D --> E --> F --> G --> H
+```
+
+---
+
+# 📚 Learning Outcomes
+
+This project provides practical exposure to important Operating Systems concepts.
+
+## Operating System Concepts
+
+- CPU Scheduling.
+- Process Management.
+- Ready Queue.
+- Process Preemption.
+- Priority-Based Scheduling.
+- Process Execution.
+
+## Programming Concepts
+
+- Python Programming.
+- Lists and Variables.
+- Loops and Conditional Statements.
+- Input and Output.
+- Mathematical Calculations.
+- Algorithm Implementation.
+
+## Performance Analysis
+
+- Completion Time.
+- Turnaround Time.
+- Waiting Time.
+- Average Waiting Time.
+- Average Turnaround Time.
+- Starvation Analysis.
+
+---
+
+# 🤝 Contributions
+
+Contributions, suggestions, and improvements are welcome.
+
+## How to Contribute
+
+1. Fork this repository.
+2. Clone your fork.
+3. Create a new branch.
+4. Make your changes.
+5. Test the implementation.
+6. Commit your changes.
+7. Submit a Pull Request.
+
+## Git Commands
+
+```bash
+git checkout -b feature/scheduling-improvement
+
+git add .
+
+git commit -m "Improve priority scheduling implementation"
+
+git push origin feature/scheduling-improvement
+```
+
+---
+
+# 📜 License
+
+This project is intended for educational and academic purposes.
+
+No formal open-source license file is currently listed in the repository. Permission to redistribute or modify the project should not be assumed.
+
+---
+
+# 👨‍💻 About the Developer
+
+<h2 align="center">Shahid Azam</h2>
+
+<h3 align="center">Computer Science Researcher | Artificial Intelligence | Python Developer</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Developer-Shahid%20Azam-0072FF?style=for-the-badge&logo=github&logoColor=white">
+  <img src="https://img.shields.io/badge/Field-Computer%20Science-8A2BE2?style=for-the-badge">
+</p>
+
+I am Shahid Azam, a Computer Science researcher interested in developing practical software solutions and exploring technologies in Artificial Intelligence, Machine Learning, Deep Learning, and Software Development.
+
+This project represents my practical work in Operating Systems and Python-based algorithm implementation.
+
+## 🎓 Academic Background
+
+- MS Computer Science.
+- Specialization in Artificial Intelligence.
+- Institute of Management Sciences, Peshawar, Pakistan.
+
+## 🔬 Research and Technical Interests
+
+- Artificial Intelligence.
+- Machine Learning.
+- Deep Learning.
+- Python Development.
+- Computer Vision.
+- Natural Language Processing.
+- Operating Systems.
+- Algorithm Design.
+
+---
+
+# 🔗 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/shahidazam2020-oss">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white">
   </a>
   <a href="https://www.linkedin.com/in/shahid-azam-mughal-787b58235">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
   </a>
-  <a href="https://www.instagram.com/shahid_uoch?igsi=d2h2czdmNWN1N3lj">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
+  <a href="https://www.researchgate.net/profile/Shahid-Azam-5">
+    <img src="https://img.shields.io/badge/ResearchGate-Research-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white">
   </a>
-<a href="https://t.me/shahiduoch">
-    <img src="https://img.shields.io/badge/TELEGRAM-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
+  <a href="https://orcid.org/0009-0001-6825-8863">
+    <img src="https://img.shields.io/badge/ORCID-Profile-A6CE39?style=for-the-badge&logo=orcid&logoColor=white">
+  </a>
+  <a href="https://t.me/shahiduoch">
+    <img src="https://img.shields.io/badge/Telegram-Contact-26A5E4?style=for-the-badge&logo=telegram&logoColor=white">
   </a>
 </p>
 
+---
+
+# ⭐ Support This Project
+
+If you find this project useful for learning Operating Systems and CPU Scheduling:
+
+- ⭐ Star this repository.
+- 🍴 Fork the project.
+- 🐛 Report issues.
+- 💡 Share suggestions.
+- 🤝 Contribute improvements.
+
+Your support and feedback are appreciated!
 
 ---
 
-## 📜 License
-
-This project is intended for **educational and academic purposes**.
-
-You are welcome to study, modify, and improve the implementation for learning purposes.
-
----
-
-# ⭐ Support
-
-If you find this project useful for learning **Operating Systems and CPU Scheduling**, consider giving the repository a ⭐ on GitHub.
-
-**Repository:**
-https://github.com/shahidazam2020-oss/priority-preemptive-scheduling2
-
----
-# ⭐ If You Find This Project Useful
-
-If this project helps you understand machine learning for healthcare prediction, consider:
-
-⭐ **Starring the repository**
-
-🍴 **Forking the project**
-
-🐛 **Opening an issue**
-
-💡 **Sharing suggestions**
-
-🤝 **Contributing improvements**
-
----
 <p align="center">
-  <b>🧠 Learn Machine Learning • 💻 Build Models • 📊 Analyze Data • 🚀 Create Projects</b>
-</p>
-<p align="center">
-  Made with ❤️ for learning, experimentation, and continuous improvement.
+
+### ⚙️ Understand Processes. Optimize Scheduling. Explore Operating Systems.
+
+**Python • CPU Scheduling • Operating Systems • Algorithm Design**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0072FF,50:243B55,100:141E30&height=130&section=footer" width="100%">
+
+**Developed by Shahid Azam**
+
+**Built with ❤️ using Python**
+
 </p>
