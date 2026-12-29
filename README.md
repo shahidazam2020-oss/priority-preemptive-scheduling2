@@ -159,7 +159,7 @@ The **Preemptive Priority CPU Scheduling** project is a Python-based implementat
 
 **Priority Scheduling is a CPU scheduling technique in which each process is assigned a priority.**
 
-The CPU selects the process with the highest priority from the ready queue.
+**The CPU selects the process with the highest priority from the ready queue.**
 
 In this implementation:
 
