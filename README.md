@@ -186,7 +186,7 @@ Consider two processes:
 
 **Process P2 has a higher priority because its priority number is smaller.**
 
-Therefore, P2 is selected when both processes are available.
+**Therefore, P2 is selected when both processes are available.**
 
 ## Preemptive vs. Non-Preemptive Scheduling
 
