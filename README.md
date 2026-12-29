@@ -204,7 +204,7 @@ This repository implements **Preemptive Priority Scheduling**.
 
 # ⚙️ Algorithm
 
-The program follows a time-based scheduling approach.
+**The program follows a time-based scheduling approach.**
 
 ## Main Algorithm Steps
 
