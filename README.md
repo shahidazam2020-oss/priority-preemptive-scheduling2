@@ -115,7 +115,7 @@ The program accepts process information through the terminal and displays the ca
 
 ## 🎯 Project Vision
 
-To demonstrate the working principles of preemptive priority scheduling through a practical Python implementation and understand how operating systems allocate CPU time among competing processes.
+**To demonstrate the working principles of preemptive priority scheduling through a practical Python implementation and understand how operating systems allocate CPU time among competing processes.**
 
 ---
 
