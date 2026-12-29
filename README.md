@@ -161,7 +161,7 @@ The **Preemptive Priority CPU Scheduling** project is a Python-based implementat
 
 **The CPU selects the process with the highest priority from the ready queue.**
 
-In this implementation:
+**In this implementation:**
 
 > **Lower priority number = Higher priority**
 
