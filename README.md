@@ -184,7 +184,7 @@ Consider two processes:
 | P1 | 3 |
 | P2 | 1 |
 
-Process P2 has a higher priority because its priority number is smaller.
+**Process P2 has a higher priority because its priority number is smaller.**
 
 Therefore, P2 is selected when both processes are available.
 
