@@ -385,7 +385,7 @@ Where:
 
 ## 4. Average Waiting Time
 
-The average waiting time represents the mean waiting time of all processes.
+**The average waiting time represents the mean waiting time of all processes.**
 
 **Formula:**
 
