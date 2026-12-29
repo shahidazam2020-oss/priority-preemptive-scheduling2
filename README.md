@@ -88,7 +88,7 @@ The **Preemptive Priority CPU Scheduling** project is a Python-based implementat
 
 **Unlike non-preemptive scheduling, a currently running process can be interrupted when a newly arrived process has a higher priority.**
 
-This implementation simulates process execution and calculates important scheduling performance metrics, including:
+**This implementation simulates process execution and calculates important scheduling performance metrics, including:**
 
 - Completion Time (CT)
 - Turnaround Time (TAT)
