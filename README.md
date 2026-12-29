@@ -96,7 +96,7 @@ This implementation simulates process execution and calculates important schedul
 - Average Waiting Time
 - Average Turnaround Time
 
-The program accepts process information through the terminal and displays the calculated scheduling results.
+**The program accepts process information through the terminal and displays the calculated scheduling results.**
 
 ## 📌 Project Information
 
