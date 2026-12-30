@@ -287,7 +287,7 @@ END
 
 # 🔄 Scheduling Workflow
 
-The following diagram illustrates the scheduling process.
+**The following diagram illustrates the scheduling process.**
 
 ```mermaid
 flowchart TD
