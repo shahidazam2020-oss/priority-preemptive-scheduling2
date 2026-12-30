@@ -813,7 +813,7 @@ Average_TAT = total_tat / n
 
 # 🧪 Testing and Validation
 
-Testing is important to verify the correctness of CPU scheduling calculations.
+**Testing is important to verify the correctness of CPU scheduling calculations.**
 
 ## Recommended Test Cases
 
