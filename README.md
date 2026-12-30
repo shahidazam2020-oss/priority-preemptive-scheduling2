@@ -501,7 +501,7 @@ The repository includes an actual program output screenshot.
 
 One important limitation of Priority Scheduling is **Starvation**.
 
-Starvation occurs when a low-priority process waits for an excessively long time because higher-priority processes continue to arrive.
+**Starvation occurs when a low-priority process waits for an excessively long time because higher-priority processes continue to arrive.**
 
 ## Example
 
