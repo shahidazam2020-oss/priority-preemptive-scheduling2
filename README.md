@@ -742,7 +742,7 @@ n = int(input("Enter number of processes: "))
 
 ## 2. Process Information Storage
 
-Python lists store process information.
+**Python lists store process information.**
 
 ```python
 pid = []
