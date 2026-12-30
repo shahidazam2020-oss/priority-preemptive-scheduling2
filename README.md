@@ -649,7 +649,7 @@ priority-preemptive-scheduling2/
 
 ## Step 1 — Install Python
 
-Download Python from:
+**Download Python from:**
 
 https://www.python.org/downloads/
 
