@@ -347,7 +347,7 @@ flowchart TD
 
 ## 1. Completion Time (CT)
 
-Completion Time represents the time at which a process finishes execution.
+**Completion Time represents the time at which a process finishes execution.**
 
 ```text
 CT = Time at which the process completes
