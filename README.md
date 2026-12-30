@@ -840,7 +840,7 @@ Average_TAT = total_tat / n
 
 ## 2. Process Preemption
 
-A newly arrived higher-priority process can interrupt the currently running process.
+**A newly arrived higher-priority process can interrupt the currently running process.**
 
 ## 3. Waiting Time
 
