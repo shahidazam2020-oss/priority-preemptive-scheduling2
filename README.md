@@ -370,7 +370,7 @@ Where:
 
 ## 3. Waiting Time (WT)
 
-Waiting Time represents the total time a process spends waiting for CPU execution.
+**Waiting Time represents the total time a process spends waiting for CPU execution.**
 
 **Formula:**
 
