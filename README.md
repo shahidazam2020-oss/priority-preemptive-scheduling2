@@ -760,7 +760,7 @@ remaining = []
 if arrival[i] <= time and remaining[i] > 0:
 ```
 
-It then selects the process with the smallest priority value.
+**It then selects the process with the smallest priority value.**
 
 ```python
 if priority[i] < highest_priority:
