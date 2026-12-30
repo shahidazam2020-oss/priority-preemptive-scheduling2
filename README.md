@@ -614,7 +614,7 @@ flowchart TD
 
 # 📁 Repository Structure
 
-The current GitHub repository contains the following files:
+**The current GitHub repository contains the following files:**
 
 ```text
 priority-preemptive-scheduling2/
