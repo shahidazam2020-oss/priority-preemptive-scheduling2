@@ -734,7 +734,7 @@ The program requests:
 
 ## 1. Process Input
 
-The program accepts the number of processes and their information.
+**The program accepts the number of processes and their information.**
 
 ```python
 n = int(input("Enter number of processes: "))
