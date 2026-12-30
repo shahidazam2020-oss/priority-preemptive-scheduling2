@@ -836,7 +836,7 @@ Average_TAT = total_tat / n
 
 ## 1. Higher Priority Processes
 
-Processes with smaller priority numbers are selected before lower-priority processes when both are available.
+**Processes with smaller priority numbers are selected before lower-priority processes when both are available.**
 
 ## 2. Process Preemption
 
