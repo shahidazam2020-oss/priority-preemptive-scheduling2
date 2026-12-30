@@ -548,7 +548,7 @@ Low Priority Process
 
 # 🏗️ Algorithm Architecture
 
-The implementation uses Python lists to maintain process information and scheduling state.
+**The implementation uses Python lists to maintain process information and scheduling state.**
 
 ## Data Structures
 
