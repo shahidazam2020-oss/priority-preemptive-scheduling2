@@ -355,7 +355,7 @@ CT = Time at which the process completes
 
 ## 2. Turnaround Time (TAT)
 
-Turnaround Time represents the total time between process arrival and completion.
+**Turnaround Time represents the total time between process arrival and completion.**
 
 **Formula:**
 
