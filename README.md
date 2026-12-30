@@ -395,7 +395,7 @@ Average WT = Sum of Waiting Times / Number of Processes
 
 ## 5. Average Turnaround Time
 
-The average turnaround time represents the mean turnaround time of all processes.
+**The average turnaround time represents the mean turnaround time of all processes.**
 
 **Formula:**
 
