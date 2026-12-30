@@ -640,7 +640,7 @@ priority-preemptive-scheduling2/
 
 ## Requirements
 
-Before running the project, ensure you have:
+**Before running the project, ensure you have:**
 
 - Python 3 installed.
 - A code editor such as VS Code (optional).
