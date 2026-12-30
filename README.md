@@ -479,7 +479,7 @@ Priority: 5
 | Average Waiting Time | 10.20 |
 | Average Turnaround Time | 15.60 |
 
-*These values are calculated from the sample dataset above.*
+**These values are calculated from the sample dataset above.**
 
 ---
 
