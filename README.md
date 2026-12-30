@@ -462,7 +462,7 @@ Priority: 5
 
 # 📈 Sample Results
 
-The following results correspond to the sample dataset.
+**The following results correspond to the sample dataset.**
 
 | PID | AT | BT | Priority | CT | TAT | WT |
 |---|---:|---:|---:|---:|---:|---:|
