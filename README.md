@@ -730,7 +730,7 @@ The program requests:
 
 # 🔍 Code Explanation
 
-The implementation uses a time-based simulation.
+**The implementation uses a time-based simulation.**
 
 ## 1. Process Input
 
