@@ -540,7 +540,7 @@ Low Priority Process
 
 **Aging is a technique that gradually increases the priority of waiting processes.**
 
-This can help prevent indefinite waiting.
+**This can help prevent indefinite waiting.**
 
 **Note:** Aging is discussed as a possible solution; it is not currently implemented in this repository.
 
