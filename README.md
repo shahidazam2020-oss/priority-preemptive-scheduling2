@@ -485,7 +485,7 @@ Priority: 5
 
 # 🖥️ Sample Output
 
-The repository includes an actual program output screenshot.
+**The repository includes an actual program output screenshot.**
 
 <p align="center">
   <img src="Program-Output.PNG" alt="Preemptive Priority CPU Scheduling Program Output" width="90%">
