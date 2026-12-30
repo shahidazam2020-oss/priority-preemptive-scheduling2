@@ -177,7 +177,7 @@ The **Preemptive Priority CPU Scheduling** project is a Python-based implementat
 
 ### Example
 
-Consider two processes:
+**Consider two processes:**
 
 | Process | Priority |
 |---|---:|
