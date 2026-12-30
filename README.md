@@ -754,7 +754,7 @@ remaining = []
 
 ## 3. Process Selection
 
-The program checks which processes have arrived and still have remaining execution time.
+**The program checks which processes have arrived and still have remaining execution time.**
 
 ```python
 if arrival[i] <= time and remaining[i] > 0:
