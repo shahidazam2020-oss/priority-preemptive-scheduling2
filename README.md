@@ -828,7 +828,7 @@ Average_TAT = total_tat / n
 | TC07 | CPU idle time | Simulation advances until a process arrives |
 | TC08 | Zero burst time | Requires input validation |
 
-*These are suggested tests, not a claim that automated tests are included in the repository.*
+**These are suggested tests, not a claim that automated tests are included in the repository.**
 
 ---
 
