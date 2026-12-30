@@ -724,7 +724,7 @@ The program requests:
 3. Burst Time.
 4. Priority.
 
-After receiving the information, the program executes the scheduling simulation and displays the calculated results.
+**After receiving the information, the program executes the scheduling simulation and displays the calculated results.**
 
 ---
 
