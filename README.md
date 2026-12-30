@@ -873,7 +873,7 @@ The simulation advances CPU time one unit at a time and waits when no process is
 
 # 🚀 Future Improvements
 
-The following features could extend the project.
+**The following features could extend the project.**
 
 ## Proposed Development Roadmap
 
