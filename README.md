@@ -538,7 +538,7 @@ Low Priority Process
 
 ## Possible Solution: Aging
 
-Aging is a technique that gradually increases the priority of waiting processes.
+**Aging is a technique that gradually increases the priority of waiting processes.**
 
 This can help prevent indefinite waiting.
 
