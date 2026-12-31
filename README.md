@@ -848,7 +848,7 @@ Average_TAT = total_tat / n
 
 ## 4. Starvation
 
-Continuous arrival of high-priority processes can cause starvation.
+**Continuous arrival of high-priority processes can cause starvation.**
 
 ## 5. CPU Utilization
 
