@@ -852,7 +852,7 @@ Average_TAT = total_tat / n
 
 ## 5. CPU Utilization
 
-The simulation advances CPU time one unit at a time and waits when no process is available.
+**The simulation advances CPU time one unit at a time and waits when no process is available.**
 
 ---
 
