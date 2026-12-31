@@ -697,7 +697,7 @@ python3 "python3 priority_preemptive.py"
 
 ## Alternative: Rename the Python File
 
-For easier execution, you can rename:
+**For easier execution, you can rename:**
 
 ```text
 python3 priority_preemptive.py
