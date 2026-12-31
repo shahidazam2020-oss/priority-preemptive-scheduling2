@@ -844,7 +844,7 @@ Average_TAT = total_tat / n
 
 ## 3. Waiting Time
 
-Lower-priority processes may experience longer waiting times.
+**Lower-priority processes may experience longer waiting times.**
 
 ## 4. Starvation
 
