@@ -1045,7 +1045,7 @@ This project represents my practical work in Operating Systems and Python-based 
 - 💡 Share suggestions.
 - 🤝 Contribute improvements.
 
-Your support and feedback are appreciated!
+**Your support and feedback are appreciated!**
 
 ---
 
