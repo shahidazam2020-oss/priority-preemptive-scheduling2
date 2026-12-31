@@ -975,7 +975,7 @@ git push origin feature/scheduling-improvement
 
 **This project is intended for educational and academic purposes.**
 
-No formal open-source license file is currently listed in the repository. Permission to redistribute or modify the project should not be assumed.
+**No formal open-source license file is currently listed in the repository. Permission to redistribute or modify the project should not be assumed.**
 
 ---
 
