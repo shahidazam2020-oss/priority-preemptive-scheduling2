@@ -1037,7 +1037,7 @@ This project represents my practical work in Operating Systems and Python-based 
 
 # ⭐ Support This Project
 
-If you find this project useful for learning Operating Systems and CPU Scheduling:
+**If you find this project useful for learning Operating Systems and CPU Scheduling:**
 
 - ⭐ Star this repository.
 - 🍴 Fork the project.
