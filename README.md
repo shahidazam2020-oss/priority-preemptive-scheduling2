@@ -801,7 +801,7 @@ waiting[current] = turnaround[current] - burst[current]
 
 ## 8. Average Metrics
 
-The program calculates the average waiting and turnaround times.
+**The program calculates the average waiting and turnaround times.**
 
 ```python
 Average_WT = total_wt / n
