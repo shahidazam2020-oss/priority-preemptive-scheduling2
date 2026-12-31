@@ -912,7 +912,7 @@ flowchart TD
 
 # 📚 Learning Outcomes
 
-This project provides practical exposure to important Operating Systems concepts.
+**This project provides practical exposure to important Operating Systems concepts.**
 
 ## Operating System Concepts
 
