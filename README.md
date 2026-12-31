@@ -681,7 +681,7 @@ cd priority-preemptive-scheduling2
 
 # 🚀 How to Run
 
-The main Python file currently contains spaces in its filename.
+**The main Python file currently contains spaces in its filename.**
 
 ## Windows
 
