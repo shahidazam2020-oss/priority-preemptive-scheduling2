@@ -945,7 +945,7 @@ This project provides practical exposure to important Operating Systems concepts
 
 # 🤝 Contributions
 
-Contributions, suggestions, and improvements are welcome.
+**Contributions, suggestions, and improvements are welcome.**
 
 ## How to Contribute
 
